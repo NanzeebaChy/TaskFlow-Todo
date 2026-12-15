@@ -51,17 +51,11 @@ No packages or build tools are required.
 
 Optional: in VS Code, install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
 
-## Screenshots
 
-| Dashboard | Add Task | Mobile View |
-|-----------|----------|-------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Add Task](screenshots/add-task.png) | ![Mobile](screenshots/mobile.png) |
-
-*(Replace these placeholders with your own screenshots.)*
 
 ## Live Demo
 
-🔗 **Live Demo:** https://your-site-name.netlify.app
+🔗 **Live Demo: https://dainty-nougat-9dd183.netlify.app
 
 ## Author
 
